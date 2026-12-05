@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Asmare's Hamusite Furniture</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EDEBE6;--surface:#F7F6F3;--ink:#1E2B27;--muted:#55605B;--accent:#1F4A3F;--on-accent:#F7F6F3;--line:#CFCBC2;--wood:#8A5A36;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141C19;--surface:#1C2723;--ink:#EDEBE6;--muted:#A6B0AA;--accent:#7FB8A6;--on-accent:#10201B;--line:#2F3D38;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141C19;--surface:#1C2723;--ink:#EDEBE6;--muted:#A6B0AA;--accent:#7FB8A6;--on-accent:#10201B;--line:#2F3D38;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Newsreader',Georgia,serif}
+h1,h2,h3,.brand,.btn,nav a,label{font-family:'Bricolage Grotesque',system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.brand{font-weight:800;font-size:1.2rem;letter-spacing:-.02em}
+nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-weight:500;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:40px 0 64px}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);line-height:.98;letter-spacing:-.035em;font-weight:800;margin:0 0 20px}
+.lead{max-width:34ch;color:var(--muted);font-size:1.2rem;margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);border:0;border-radius:6px;padding:14px 24px;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:10px}
+.stage{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px 20px 18px}
+.stage svg{width:100%;height:auto;display:block}
+.swatches{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.swatches span{font-family:'Bricolage Grotesque',sans-serif;font-weight:500;font-size:.9rem;margin-right:4px}
+.sw{width:36px;height:36px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0;box-shadow:0 0 0 1px var(--line)}
+.sw[aria-pressed="true"]{border-color:var(--ink)}
+.finish{font-size:.95rem;color:var(--muted);margin:8px 0 0}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.025em;line-height:1.1;margin:0 0 28px;max-width:20ch}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+h3{font-size:1.25rem;margin:0 0 6px}
+.cols p{margin:0;color:var(--muted)}
+.tile{border-top:6px solid var(--wood);padding-top:14px}
+.tile:nth-child(2){border-color:#3C4A44}.tile:nth-child(3){border-color:#B9B2A3}
+.price{color:var(--ink);font-family:'Bricolage Grotesque',sans-serif;font-weight:700;margin-top:10px!important}
+form{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end;max-width:760px}
+label{display:grid;gap:6px;font-weight:500;font-size:.95rem}
+input,select{font:inherit;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+#ok{margin-top:16px;font-weight:500;color:var(--accent)}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero,.cols,form{grid-template-columns:1fr}nav a:not(:last-child){display:none}.btn.ghost{margin:10px 0 0}}
+@media(prefers-reduced-motion:no-preference){.chair-fill{transition:fill .35s ease}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">Asmare’s Hamusite</div><nav><a href="#collections">Collections</a><a href="#why">Why Hamusite</a><a href="#visit">Book a visit</a></nav></header>
+
+<main>
+<div class="hero">
+<div>
+<h1>Solid wood furniture, made to last decades.</h1>
+<p class="lead">Chairs, tables and storage built from sustainably sourced hardwood, finished by hand and delivered assembled.</p>
+<a class="btn" href="#collections">Shop collections</a><a class="btn ghost" href="#visit">Book a showroom visit</a>
+</div>
+<div class="stage">
+<svg viewBox="0 0 320 300" role="img" aria-label="Dining chair shown in the selected wood finish">
+<ellipse cx="160" cy="276" rx="110" ry="9" fill="currentColor" opacity=".12"/>
+<rect class="chair-fill" id="back" x="92" y="28" width="136" height="104" rx="10" fill="#8A5A36"/>
+<rect x="110" y="46" width="100" height="68" rx="6" fill="#000" opacity=".12"/>
+<rect class="chair-fill" id="seat" x="70" y="132" width="180" height="30" rx="8" fill="#8A5A36"/>
+<rect class="chair-fill" id="l1" x="84" y="162" width="20" height="108" rx="4" fill="#8A5A36"/>
+<rect class="chair-fill" id="l2" x="216" y="162" width="20" height="108" rx="4" fill="#8A5A36"/>
+<rect x="104" y="196" width="112" height="10" fill="#000" opacity=".12"/>
+</svg>
+<div class="swatches" role="group" aria-label="Wood finish">
+<span>Finish</span>
+<button class="sw" style="background:#8A5A36" data-n="Walnut" aria-label="Walnut" aria-pressed="true"></button>
+<button class="sw" style="background:#C79A62" data-n="Natural oak" aria-label="Natural oak" aria-pressed="false"></button>
+<button class="sw" style="background:#4A3326" data-n="Smoked ash" aria-label="Smoked ash" aria-pressed="false"></button>
+<button class="sw" style="background:#A9A292" data-n="Grey-washed maple" aria-label="Grey-washed maple" aria-pressed="false"></button>
+</div>
+<p class="finish" id="fname" aria-live="polite">Walnut: deep brown, darkens gently with age.</p>
+</div>
+</div>
+
+<section id="collections">
+<h2>Three collections, one workshop</h2>
+<div class="cols">
+<div class="tile"><h3>Dining</h3><p>Tables seating four to ten, with chairs sold singly or in sets.</p><p class="price">From $890</p></div>
+<div class="tile"><h3>Living</h3><p>Sofa frames, coffee tables and shelving that fit small rooms.</p><p class="price">From $420</p></div>
+<div class="tile"><h3>Bedroom</h3><p>Bed frames, dressers and bedside tables in matching finishes.</p><p class="price">From $350</p></div>
+</div>
+</section>
+
+<section id="why">
+<h2>Built differently, and we can show you how</h2>
+<div class="cols">
+<div><h3>Joined, not glued</h3><p>Mortise-and-tenon joints keep every piece rigid and repairable.</p></div>
+<div><h3>25-year guarantee</h3><p>If a joint fails under normal use, we repair or replace it.</p></div>
+<div><h3>Delivered assembled</h3><p>Two-person delivery, set up in your room, packaging taken away.</p></div>
+</div>
+</section>
+
+<section id="visit">
+<h2>See the wood before you buy</h2>
+<form id="f">
+<label>Your email<input type="email" required id="em" autocomplete="email"></label>
+<label>Interested in<select id="int"><option>Dining</option><option>Living</option><option>Bedroom</option></select></label>
+<button class="btn" type="submit">Book a visit</button>
+</form>
+<p id="ok" role="status"></p>
+</section>
+</main>
+
+<footer>Asmare’s Hamusite Furniture. Sample content for a starter page: replace prices and claims with your own.</footer>
+</div>
+
+<script>
+(function(){
+var sw=document.querySelectorAll('.sw'),ids=['back','seat','l1','l2'],fn=document.getElementById('fname');
+var notes={'Walnut':'Walnut: deep brown, darkens gently with age.','Natural oak':'Natural oak: light and warm, shows the grain.','Smoked ash':'Smoked ash: near-black, suits modern rooms.','Grey-washed maple':'Grey-washed maple: soft and cool, easy to pair.'};
+sw.forEach(function(b){b.addEventListener('click',function(){
+sw.forEach(function(x){x.setAttribute('aria-pressed','false')});
+b.setAttribute('aria-pressed','true');
+var c=b.style.backgroundColor;
+ids.forEach(function(i){document.getElementById(i).style.fill=c});
+fn.textContent=notes[b.dataset.n];
+})});
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+document.getElementById('ok').textContent='Thanks. We will email you showroom times for '+document.getElementById('int').value.toLowerCase()+'.';
+});
+})();
+</script>
+</body>
+</html>
